@@ -1,0 +1,46 @@
+[3.808s] Invoking command in '/mnt/c/Users/ihsan/OneDrive/Desktop/Yol Takip Robotu/src/line_follower_pkg': PYTHONPATH=/mnt/c/Users/ihsan/OneDrive/Desktop/Yol Takip Robotu/build/line_follower_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/mnt/c/Users/ihsan/OneDrive/Desktop/Yol Takip Robotu/install/line_follower_pkg/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/line_follower_pkg build --build-base /mnt/c/Users/ihsan/OneDrive/Desktop/Yol Takip Robotu/build/line_follower_pkg/build install --record /mnt/c/Users/ihsan/OneDrive/Desktop/Yol Takip Robotu/build/line_follower_pkg/install.log --single-version-externally-managed install_data
+[4.318s] running egg_info
+[4.324s] creating ../../build/line_follower_pkg/line_follower_pkg.egg-info
+[4.347s] writing ../../build/line_follower_pkg/line_follower_pkg.egg-info/PKG-INFO
+[4.365s] writing dependency_links to ../../build/line_follower_pkg/line_follower_pkg.egg-info/dependency_links.txt
+[4.375s] writing entry points to ../../build/line_follower_pkg/line_follower_pkg.egg-info/entry_points.txt
+[4.390s] writing requirements to ../../build/line_follower_pkg/line_follower_pkg.egg-info/requires.txt
+[4.395s] writing top-level names to ../../build/line_follower_pkg/line_follower_pkg.egg-info/top_level.txt
+[4.404s] writing manifest file '../../build/line_follower_pkg/line_follower_pkg.egg-info/SOURCES.txt'
+[4.503s] reading manifest file '../../build/line_follower_pkg/line_follower_pkg.egg-info/SOURCES.txt'
+[4.603s] writing manifest file '../../build/line_follower_pkg/line_follower_pkg.egg-info/SOURCES.txt'
+[4.611s] running build
+[4.613s] running build_py
+[4.622s] creating /mnt/c/Users/ihsan/OneDrive/Desktop/Yol Takip Robotu/build/line_follower_pkg/build
+[4.625s] creating /mnt/c/Users/ihsan/OneDrive/Desktop/Yol Takip Robotu/build/line_follower_pkg/build/lib
+[4.630s] creating /mnt/c/Users/ihsan/OneDrive/Desktop/Yol Takip Robotu/build/line_follower_pkg/build/lib/line_follower_pkg
+[4.645s] copying line_follower_pkg/line_follower.py -> /mnt/c/Users/ihsan/OneDrive/Desktop/Yol Takip Robotu/build/line_follower_pkg/build/lib/line_follower_pkg
+[4.671s] copying line_follower_pkg/__init__.py -> /mnt/c/Users/ihsan/OneDrive/Desktop/Yol Takip Robotu/build/line_follower_pkg/build/lib/line_follower_pkg
+[5.278s] running install
+[5.310s] running install_lib
+[5.450s] creating /mnt/c/Users/ihsan/OneDrive/Desktop/Yol Takip Robotu/install/line_follower_pkg/lib/python3.12/site-packages/line_follower_pkg
+[5.501s] copying /mnt/c/Users/ihsan/OneDrive/Desktop/Yol Takip Robotu/build/line_follower_pkg/build/lib/line_follower_pkg/line_follower.py -> /mnt/c/Users/ihsan/OneDrive/Desktop/Yol Takip Robotu/install/line_follower_pkg/lib/python3.12/site-packages/line_follower_pkg
+[5.612s] copying /mnt/c/Users/ihsan/OneDrive/Desktop/Yol Takip Robotu/build/line_follower_pkg/build/lib/line_follower_pkg/__init__.py -> /mnt/c/Users/ihsan/OneDrive/Desktop/Yol Takip Robotu/install/line_follower_pkg/lib/python3.12/site-packages/line_follower_pkg
+[5.697s] byte-compiling /mnt/c/Users/ihsan/OneDrive/Desktop/Yol Takip Robotu/install/line_follower_pkg/lib/python3.12/site-packages/line_follower_pkg/line_follower.py to line_follower.cpython-312.pyc
+[5.773s] byte-compiling /mnt/c/Users/ihsan/OneDrive/Desktop/Yol Takip Robotu/install/line_follower_pkg/lib/python3.12/site-packages/line_follower_pkg/__init__.py to __init__.cpython-312.pyc
+[5.887s] running install_data
+[5.906s] creating /mnt/c/Users/ihsan/OneDrive/Desktop/Yol Takip Robotu/install/line_follower_pkg/share/ament_index
+[5.920s] creating /mnt/c/Users/ihsan/OneDrive/Desktop/Yol Takip Robotu/install/line_follower_pkg/share/ament_index/resource_index
+[5.928s] creating /mnt/c/Users/ihsan/OneDrive/Desktop/Yol Takip Robotu/install/line_follower_pkg/share/ament_index/resource_index/packages
+[5.965s] copying resource/line_follower_pkg -> /mnt/c/Users/ihsan/OneDrive/Desktop/Yol Takip Robotu/install/line_follower_pkg/share/ament_index/resource_index/packages
+[6.141s] copying package.xml -> /mnt/c/Users/ihsan/OneDrive/Desktop/Yol Takip Robotu/install/line_follower_pkg/share/line_follower_pkg
+[6.195s] creating /mnt/c/Users/ihsan/OneDrive/Desktop/Yol Takip Robotu/install/line_follower_pkg/share/line_follower_pkg/launch
+[6.276s] copying launch/simulation.launch.py -> /mnt/c/Users/ihsan/OneDrive/Desktop/Yol Takip Robotu/install/line_follower_pkg/share/line_follower_pkg/launch
+[6.348s] creating /mnt/c/Users/ihsan/OneDrive/Desktop/Yol Takip Robotu/install/line_follower_pkg/share/line_follower_pkg/worlds
+[6.365s] copying worlds/line_track.world -> /mnt/c/Users/ihsan/OneDrive/Desktop/Yol Takip Robotu/install/line_follower_pkg/share/line_follower_pkg/worlds
+[6.542s] creating /mnt/c/Users/ihsan/OneDrive/Desktop/Yol Takip Robotu/install/line_follower_pkg/share/line_follower_pkg/models
+[6.597s] copying models/turtlebot3_burger_camera.urdf.xacro -> /mnt/c/Users/ihsan/OneDrive/Desktop/Yol Takip Robotu/install/line_follower_pkg/share/line_follower_pkg/models
+[6.686s] copying models/burger_camera.sdf -> /mnt/c/Users/ihsan/OneDrive/Desktop/Yol Takip Robotu/install/line_follower_pkg/share/line_follower_pkg/models
+[6.734s] creating /mnt/c/Users/ihsan/OneDrive/Desktop/Yol Takip Robotu/install/line_follower_pkg/share/line_follower_pkg/config
+[6.762s] copying config/bridge.yaml -> /mnt/c/Users/ihsan/OneDrive/Desktop/Yol Takip Robotu/install/line_follower_pkg/share/line_follower_pkg/config
+[6.798s] running install_egg_info
+[6.855s] Copying ../../build/line_follower_pkg/line_follower_pkg.egg-info to /mnt/c/Users/ihsan/OneDrive/Desktop/Yol Takip Robotu/install/line_follower_pkg/lib/python3.12/site-packages/line_follower_pkg-0.0.0-py3.12.egg-info
+[8.827s] running install_scripts
+[10.478s] Installing line_follower script to /mnt/c/Users/ihsan/OneDrive/Desktop/Yol Takip Robotu/install/line_follower_pkg/lib/line_follower_pkg
+[10.489s] writing list of installed files to '/mnt/c/Users/ihsan/OneDrive/Desktop/Yol Takip Robotu/build/line_follower_pkg/install.log'
+[10.510s] Invoked command in '/mnt/c/Users/ihsan/OneDrive/Desktop/Yol Takip Robotu/src/line_follower_pkg' returned '0': PYTHONPATH=/mnt/c/Users/ihsan/OneDrive/Desktop/Yol Takip Robotu/build/line_follower_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/mnt/c/Users/ihsan/OneDrive/Desktop/Yol Takip Robotu/install/line_follower_pkg/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/line_follower_pkg build --build-base /mnt/c/Users/ihsan/OneDrive/Desktop/Yol Takip Robotu/build/line_follower_pkg/build install --record /mnt/c/Users/ihsan/OneDrive/Desktop/Yol Takip Robotu/build/line_follower_pkg/install.log --single-version-externally-managed install_data

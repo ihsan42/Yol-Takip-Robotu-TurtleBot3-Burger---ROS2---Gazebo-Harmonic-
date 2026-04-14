@@ -1,0 +1,175 @@
+<?xml version="1.0" ?>
+<sdf version="1.9">
+  <world name="line_tracking_world">
+    <physics name="1ms" type="ignored">
+      <max_step_size>0.001</max_step_size>
+      <real_time_factor>1.0</real_time_factor>
+    </physics>
+    <plugin filename="gz-sim-physics-system" name="gz::sim::systems::Physics" />
+    <plugin filename="gz-sim-user-commands-system" name="gz::sim::systems::UserCommands" />
+    <plugin filename="gz-sim-scene-broadcaster-system" name="gz::sim::systems::SceneBroadcaster" />
+    <plugin filename="gz-sim-sensors-system" name="gz::sim::systems::Sensors">
+      <render_engine>ogre2</render_engine>
+    </plugin>
+
+    <light type="directional" name="sun">
+      <cast_shadows>true</cast_shadows>
+      <pose>0 0 10 0 0 0</pose>
+      <diffuse>0.8 0.8 0.8 1</diffuse>
+      <specular>0.2 0.2 0.2 1</specular>
+      <direction>-0.5 0.1 -0.9</direction>
+    </light>
+
+    <model name="ground_plane">
+      <static>true</static>
+      <link name="link">
+        <collision name="collision">
+          <geometry>
+            <plane>
+              <normal>0 0 1</normal>
+              <size>100 100</size>
+            </plane>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <plane>
+              <normal>0 0 1</normal>
+              <size>100 100</size>
+            </plane>
+          </geometry>
+          <material>
+            <ambient>0.8 0.8 0.8 1</ambient>
+            <diffuse>0.8 0.8 0.8 1</diffuse>
+            <specular>0.8 0.8 0.8 1</specular>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <!-- Complex Track (Scaled 50%) -->
+    <!-- Start point (0,0) -->
+    <model name="yellow_line">
+      <static>true</static>
+      <pose>0 0 0.001 0 0 0</pose>
+      
+      <!-- Segment 1: Starting Straight (5m) -->
+      <link name="seg1">
+        <visual name="v1">
+          <pose>2.5 0 0 0 0 0</pose>
+          <geometry><box><size>5.0 0.2 0.001</size></box></geometry>
+          <material><ambient>1 1 0 1</ambient><diffuse>1 1 0 1</diffuse></material>
+        </visual>
+      </link>
+      
+      <!-- Segment 2: Curve 1 -->
+      <link name="seg2">
+        <visual name="v2">
+          <pose>5.5 0.5 0 0 0 0.785</pose>
+          <geometry><box><size>1.415 0.2 0.001</size></box></geometry>
+          <material><ambient>1 1 0 1</ambient><diffuse>1 1 0 1</diffuse></material>
+        </visual>
+      </link>
+      
+      <!-- Segment 3: Right Side Straight (4m) -->
+      <link name="seg3">
+        <visual name="v3">
+          <pose>6 3 0 0 0 1.57</pose>
+          <geometry><box><size>4.0 0.2 0.001</size></box></geometry>
+          <material><ambient>1 1 0 1</ambient><diffuse>1 1 0 1</diffuse></material>
+        </visual>
+      </link>
+      
+      <!-- Segment 4: Curve 2 -->
+      <link name="seg4">
+        <visual name="v4">
+          <pose>5.5 5.5 0 0 0 2.35</pose>
+          <geometry><box><size>1.415 0.2 0.001</size></box></geometry>
+          <material><ambient>1 1 0 1</ambient><diffuse>1 1 0 1</diffuse></material>
+        </visual>
+      </link>
+      
+      <!-- Segment 5: Top Straight (2.5m) -->
+      <link name="seg5">
+        <visual name="v5">
+          <pose>3.75 6 0 0 0 0</pose>
+          <geometry><box><size>2.5 0.2 0.001</size></box></geometry>
+          <material><ambient>1 1 0 1</ambient><diffuse>1 1 0 1</diffuse></material>
+        </visual>
+      </link>
+      
+      <!-- Segment 6: S-Curve Part 1 -->
+      <link name="seg6">
+        <visual name="v6">
+          <pose>2 5.5 0 0 0 -2.35</pose>
+          <geometry><box><size>1.415 0.2 0.001</size></box></geometry>
+          <material><ambient>1 1 0 1</ambient><diffuse>1 1 0 1</diffuse></material>
+        </visual>
+      </link>
+
+      <!-- Segment 7: S-Curve Part 2 -->
+      <link name="seg7">
+        <visual name="v7">
+          <pose>1 5.5 0 0 0 2.35</pose>
+          <geometry><box><size>1.415 0.2 0.001</size></box></geometry>
+          <material><ambient>1 1 0 1</ambient><diffuse>1 1 0 1</diffuse></material>
+        </visual>
+      </link>
+      
+      <!-- Segment 8: Top Left Straight (3m) -->
+      <link name="seg8">
+        <visual name="v8">
+          <pose>-1 6 0 0 0 0</pose>
+          <geometry><box><size>3.0 0.2 0.001</size></box></geometry>
+          <material><ambient>1 1 0 1</ambient><diffuse>1 1 0 1</diffuse></material>
+        </visual>
+      </link>
+
+      <!-- Segment 9: Curve 3 -->
+      <link name="seg9">
+        <visual name="v9">
+          <pose>-3 5.5 0 0 0 -2.35</pose>
+          <geometry><box><size>1.415 0.2 0.001</size></box></geometry>
+          <material><ambient>1 1 0 1</ambient><diffuse>1 1 0 1</diffuse></material>
+        </visual>
+      </link>
+
+      <!-- Segment 10: Left Side Long Straight (5m) -->
+      <link name="seg10">
+        <visual name="v10">
+          <pose>-3.5 2.5 0 0 0 1.57</pose>
+          <geometry><box><size>5.0 0.2 0.001</size></box></geometry>
+          <material><ambient>1 1 0 1</ambient><diffuse>1 1 0 1</diffuse></material>
+        </visual>
+      </link>
+
+      <!-- Segment 11: Curve 4 -->
+      <link name="seg11">
+        <visual name="v11">
+          <pose>-3 -0.5 0 0 0 -0.785</pose>
+          <geometry><box><size>1.415 0.2 0.001</size></box></geometry>
+          <material><ambient>1 1 0 1</ambient><diffuse>1 1 0 1</diffuse></material>
+        </visual>
+      </link>
+
+      <!-- Segment 12: Bottom Straight (3.5m) -->
+      <link name="seg12">
+        <visual name="v12">
+          <pose>-0.75 -1 0 0 0 0</pose>
+          <geometry><box><size>3.5 0.2 0.001</size></box></geometry>
+          <material><ambient>1 1 0 1</ambient><diffuse>1 1 0 1</diffuse></material>
+        </visual>
+      </link>
+
+      <!-- Segment 13: Loop Closure -->
+      <link name="seg13">
+        <visual name="v13">
+          <pose>0.5 -0.5 0 0 0 2.35</pose>
+          <geometry><box><size>1.415 0.2 0.001</size></box></geometry>
+          <material><ambient>1 1 0 1</ambient><diffuse>1 1 0 1</diffuse></material>
+        </visual>
+      </link>
+    </model>
+
+  </world>
+</sdf>
